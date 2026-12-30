@@ -14,7 +14,7 @@ nav_order: 2
 
 <h2 style="text-align: center"><u>Working Papers</u></h2>
 
-### "How do we Teach Emotions?" &nbsp; <small><a href="/assets/pdf/MiiE_Emotions_Paper_06-04.pdf" download>Link to draft</a></small>
+### "How do we Teach Emotions?" &nbsp; <small><a href="/assets/pdf/MiiE_Emotions_2026.pdf" download>Link to draft</a></small>
 
 ##### with Anjali Adukia, Matthew Bonci, Paula Dastres Gallardo, Emileigh Harrison, and Teodora Tsasz
 
